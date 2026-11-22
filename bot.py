@@ -171,6 +171,7 @@ def clean_caption(original):
         r"AJK-BOY\.\&\.MHDZubair|"
         r"Cinevood|"  r"      MHDZubair.\.\&\.AJK.BOY|"
         r"SRBRipx_Official|"
+        r"Mrn_Officialx|"
 r"MHDZubair\.\&\.Ajk.BOY|"
         r"PMTV4|"
 r"MHD\.AJK|"
