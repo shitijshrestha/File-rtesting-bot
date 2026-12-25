@@ -165,6 +165,7 @@ def clean_caption(original):
         r"hub|"
         r"bhavik611|"
         r"mrxvoltz|"
+        r"HindiTVZone|"
         r"srp_main_channel|"
         r"srbrips|"
         r"SARDAR\.\&\.MHDZubair|"
